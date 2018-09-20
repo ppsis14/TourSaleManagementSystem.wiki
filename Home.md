@@ -22,29 +22,17 @@ Welcome to the TourSaleManagementSystem wiki!
 
 **Our Persona**
 * Manager Persona
-![](product_and_process/manager_persona.jpg)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/manager_persona.jpg)
 
 * Sale Persona
-![](product_and_process/sale_persona.jpg)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sale_persona.jpg)
 
-**Our Process**
-![](product_and_process/Present_SE_1.0.002.jpeg)
+* User Story and Sprint 1
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/Screen%20Shot%202561-09-18%20at%2020.35.35.jpg)
+* Sprint 1 and Burndown Chart
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/Screen%20Shot%202561-09-18%20at%2020.35.16%202.png)
 
-![](product_and_process/Present_SE_1.0.003.jpeg)
+* UI Flows
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/Tour-Sale-Management-System-UI.png)
 
-
-**Our Product**
-![](product_and_process/Present_SE_1.0.004.jpeg)
-
-![](product_and_process/Present_SE_1.0.005.jpeg)
-
-![](product_and_process/Present_SE_1.0.006.jpeg)
-
-![](product_and_process/Present_SE_1.0.007.jpeg)
-
-![](product_and_process/Present_SE_1.0.008.jpeg)
-
-![](product_and_process/Present_SE_1.0.009.jpeg)
-
-![](product_and_process/Present_SE_1.0.010.jpeg)
 
