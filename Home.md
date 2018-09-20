@@ -28,11 +28,10 @@ Welcome to the TourSaleManagementSystem wiki!
 ![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sale_persona.jpg)
 
 * User Story and Sprint 1
-![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/Screen%20Shot%202561-09-18%20at%2020.35.35.jpg)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/user-story.jpg)
 * Sprint 1 and Burndown Chart
-![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/Screen%20Shot%202561-09-18%20at%2020.35.16%202.png)
+![Home](hhttps://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/burndown-chart.png)
 
 * UI Flows
 ![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/Tour-Sale-Management-System-UI.png)
-
 
