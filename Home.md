@@ -1,5 +1,5 @@
 Welcome to the TourSaleManagementSystem wiki!
-# Tour's sale System Management
+# Tour Sale System Management
 * This program was developed for sale persons of tour company to collect all important information from new clients who want to reserve tour packages.
 * This program will make it easier for company to store information.
 
