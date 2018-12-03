@@ -7,17 +7,17 @@ Welcome to the TourSaleManagementSystem wiki!
 * Login
     > For the safety of accessing or managing customer information
 * Home
-    > Show all function that sale can use
-* Reservation Card
-    > Create new client and fill client information
-* Member Card
-    > Create new client member who will get privileges in the travel services that validate about 5 year/person. And can find information of member by search function
+    > Show all function that employee can use
+* Reservation 
+    > Create new customer and fill customer information
+* Customer Management
+    > Manage all customer that have been use my company service by edition, deletion and updgate information
 * Tour Checking
     > Can check status of client that reserve tour with us
 * Invoice
-    > Can generate invoice to each client
+    > Can generate invoice to each reservation list of customer
 * Payment Receipt
-    > Can generate receipt to each client
+    > Can generate receipt to each reservation list of customer
 * Logout
 
 **Our Persona**
