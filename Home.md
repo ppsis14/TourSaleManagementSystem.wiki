@@ -27,10 +27,20 @@ Welcome to the TourSaleManagementSystem wiki!
 * Sale Persona
 ![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sale_persona.jpg)
 
-* User Story and Sprint 1
+* User Story
 ![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/product_backlog.png)
 * Sprint 1 and Burndown Chart
-![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/burndown-chart2.png)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sprint1_product_backlog.png)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sprint1_burndown_chart.png)
+* Sprint 2 and Burndown Chart
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sprint2_product_backlog.png)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sprint2_burndown_chart.png)
+* Sprint 3 and Burndown Chart
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sprint3_product_backlog.png)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sprint3_burndown_chart.png)
+* Sprint 4 and Burndown Chart
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sprint4_product_backlog.png)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sprint4_burndown_chart.png)
 
 * UI Flows
 ![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/Tour-Sale-Management-System-UI.png)
