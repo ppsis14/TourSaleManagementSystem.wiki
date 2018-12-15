@@ -28,7 +28,7 @@ Welcome to the TourSaleManagementSystem wiki!
 ![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sale_persona.jpg)
 
 * User Story and Sprint 1
-![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/user-story.jpg)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/product_backlog.png)
 * Sprint 1 and Burndown Chart
 ![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/burndown-chart2.png)
 
