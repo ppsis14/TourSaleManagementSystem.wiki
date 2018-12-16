@@ -43,4 +43,4 @@ Welcome to the TourSaleManagementSystem wiki!
 ![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/sprint4_burndown_chart.png)
 
 * UI Flows
-![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/Tour-Sale-Management-System-UI.png)
+![Home](https://github.com/ppsis14/TourSaleManagementSystem/blob/master/product_and_process/ui_flow.png)
